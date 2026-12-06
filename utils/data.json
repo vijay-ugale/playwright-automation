@@ -1,0 +1,31 @@
+
+   [
+    {
+     
+      "firstName": "Vijay",
+      "lastName": "Ugale",
+      "address": "Pune",
+      "city": "Hadapsar",
+      "state": "Maharashtra",
+      "zipCode": "411028",
+      "phoneNumber": "9876543210",
+      "ssn": "123456789",
+      "username": "vijay_0015",
+      "password": "Test@123456",
+      "confirmPassword": "Test@123456"
+    },
+    {
+      
+      "firstName": "Rahul",
+      "lastName": "Patil",
+      "address": "Mumbai",
+      "city": "Andheri",
+      "state": "Maharashtra",
+      "zipCode": "400053",
+      "phoneNumber": "9876501234",
+      "ssn": "987654321",
+      "username": "rahul_0023",
+      "password": "Rahul@1234",
+      "confirmPassword": "Rahul@1234"
+    }
+  ]
