@@ -5,4 +5,6 @@ test('openaccount', async ({ page }) => {
 
     console.log('open account test case')
 
+    console.log("account updated")
+
 })
